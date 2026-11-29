@@ -1,5 +1,7 @@
 # FakeSix
 
+[![Test](https://github.com/saqibkayani2077/fakesix/actions/workflows/test.yml/badge.svg)](https://github.com/saqibkayani2077/fakesix/actions/workflows/test.yml)
+
 **Ran a "GTA 6 for PC" download? Find out what it could have taken, and what to do in the next 30 minutes.**
 
 There is no GTA 6 for PC. Rockstar has not released one. Every "PC version", "crack", "repack",
