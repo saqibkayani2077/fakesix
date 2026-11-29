@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FakeSix: did a fake GTA 6 download steal your logins?</title>
+<meta name="description" content="Free, no-download check for anyone who ran a fake 'GTA 6 for PC' file. Find out what it could have taken and get a recovery plan in the right order.">
+<meta property="og:title" content="Ran a 'GTA 6 for PC' download? Do this now.">
+<meta property="og:description" content="There is no GTA 6 for PC. Free check and recovery plan, no download needed.">
+<meta property="og:type" content="website">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --text:#eef0f4; --muted:#a3aab8; --warn:#ffb020; --bad:#ff5a5f; --ok:#3ecf8e; --accent:#7aa7ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:clamp(28px,6vw,42px); line-height:1.15; margin:8px 0 12px; letter-spacing:-0.02em; }
+  h2 { font-size:22px; margin:0 0 8px; }
+  p { margin:0 0 12px; }
+  .lede { color:var(--muted); font-size:19px; }
+  .banner { background:#2a1d0a; border:1px solid #5a3d0d; color:#ffd58a; padding:14px 16px; border-radius:12px; margin:20px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:16px 0; }
+  .step { color:var(--accent); font-weight:700; font-size:14px; text-transform:uppercase; letter-spacing:.06em; }
+  label.opt { display:flex; gap:12px; align-items:flex-start; padding:12px; margin:8px 0; border:1px solid var(--line); border-radius:10px; cursor:pointer; min-height:48px; }
+  label.opt:hover { border-color:var(--accent); }
+  input[type=checkbox], input[type=radio] { width:22px; height:22px; margin-top:2px; accent-color:var(--accent); flex:none; }
+  button { background:var(--accent); color:#0b1020; border:0; border-radius:10px; padding:14px 20px; font:700 17px system-ui,sans-serif; cursor:pointer; min-height:48px; }
+  button.secondary { background:transparent; color:var(--text); border:1px solid var(--line); }
+  ol.plan li { margin:10px 0; }
+  ol.plan li.done { color:var(--muted); text-decoration:line-through; }
+  .verdict { padding:16px; border-radius:12px; margin:12px 0; font-weight:600; }
+  .verdict.bad { background:#2b1214; border:1px solid #6b2a2e; color:#ffc2c4; }
+  .verdict.unsure { background:#2a2210; border:1px solid #5d4b1b; color:#ffe2a6; }
+  .verdict.ok { background:#10261d; border:1px solid #1f5a40; color:#b8f0d6; }
+  a { color:var(--accent); }
+  code { background:#0b0d11; border:1px solid var(--line); padding:2px 6px; border-radius:6px; font-size:15px; }
+  .muted { color:var(--muted); font-size:15px; }
+  .hidden { display:none; }
+  footer { margin-top:40px; color:var(--muted); font-size:14px; }
+  @media print { body { background:#fff; color:#000; } .card { border-color:#999; background:#fff; } button, .noprint { display:none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="step">FakeSix</div>
+  <h1>Ran a “GTA 6 for PC” download? Here’s what to do now.</h1>
+  <p class="lede">There is no GTA 6 for PC. Rockstar hasn’t released one. Every “PC version”, “crack”, “repack”, “early access” or “60fps patch” is fake, and many of them steal passwords.</p>
+
+  <div class="banner"><strong>Antivirus deleted it?</strong> That doesn’t undo what it took before it was caught. Answer three quick questions to get a recovery plan in the right order. Nothing is downloaded and nothing leaves this page.</div>
+
+  <section class="card" id="q1">
+    <div class="step">Step 1 of 3</div>
+    <h2>Did anyone open a “GTA 6” file on this PC?</h2>
+    <label class="opt"><input type="radio" name="ran" value="yes"> <span><strong>Yes</strong>, a file was opened or installed (even if nothing seemed to happen)</span></label>
+    <label class="opt"><input type="radio" name="ran" value="unsure"> <span><strong>Not sure</strong>, someone in the house might have</span></label>
+    <label class="opt"><input type="radio" name="ran" value="no"> <span><strong>No</strong>, it was downloaded but never opened</span></label>
+  </section>
+
+  <section class="card" id="q2">
+    <div class="step">Step 2 of 3</div>
+    <h2>Check what Windows already caught</h2>
+    <p>On the PC: open <strong>Start</strong>, type <strong>Windows Security</strong>, open it, then choose <strong>Virus &amp; threat protection → Protection history</strong>.</p>
+    <label class="opt"><input type="radio" name="hist" value="stealer"> <span>I see entries with names like <code>Vidar</code>, <code>Lumma</code>, <code>RedLine</code>, <code>Stealer</code>, <code>RAT</code>, <code>Trojan</code> or <code>Ransom</code></span></label>
+    <label class="opt"><input type="radio" name="hist" value="other"> <span>I see entries, but none like those</span></label>
+    <label class="opt"><input type="radio" name="hist" value="none"> <span>It’s empty, or I can’t open it</span></label>
+  </section>
+
+  <section class="card" id="q3">
+    <div class="step">Step 3 of 3</div>
+    <h2>What was used on that PC?</h2>
+    <p class="muted">Tick everything that was signed in or saved on it. A password stealer goes after these first.</p>
+    <div id="assets"></div>
+  </section>
+
+  <div class="noprint"><button id="go">Show my recovery plan</button></div>
+
+  <section class="card hidden" id="result">
+    <h2>Your recovery plan</h2>
+    <div id="verdict"></div>
+    <p><strong>Do these from a different device</strong>, like your phone. A stealer may still be on the PC. Tick each step as you go.</p>
+    <ol class="plan" id="plan"></ol>
+    <div class="noprint" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+      <button class="secondary" onclick="window.print()">Print this plan</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Want a deeper check?</h2>
+    <p>The FakeSix script checks the PC itself: it lists fake GTA 6 files and the website each came from, reads Windows Security’s full history, and spots programs set to start from odd places. It’s one readable file, changes nothing and deletes nothing.</p>
+    <p><a href="https://github.com/saqibkayani2077/fakesix">Get it and read it first on GitHub</a></p>
+  </section>
+
+  <footer>
+    FakeSix is free and open source (MIT). It is not an antivirus and cannot prove a PC is clean. If something ran, the only sure cure is to back up your files and reset Windows.<br>
+    Not affiliated with Rockstar Games or Take-Two Interactive. “GTA” is used only to describe the fake downloads.
+  </footer>
+</main>
+<script>
+const ASSETS = [
+  ['browser', 'Passwords or cards saved in Chrome, Edge, Firefox, Brave or Opera'],
+  ['email', 'Email (Gmail, Outlook, iCloud)'],
+  ['discord', 'Discord'],
+  ['steam', 'Steam'],
+  ['epic', 'Epic Games / Fortnite'],
+  ['rockstar', 'Rockstar Games Launcher'],
+  ['console', 'PlayStation or Xbox account'],
+  ['social', 'Instagram, TikTok, Snapchat or X'],
+  ['bank', 'Online banking or PayPal'],
+  ['crypto', 'A crypto wallet (MetaMask, Exodus, Phantom and others)']
+];
+const box = document.getElementById('assets');
+for (const [id, label] of ASSETS) {
+  const l = document.createElement('label'); l.className = 'opt';
+  l.innerHTML = `<input type="checkbox" value="${id}"> <span>${label}</span>`;
+  box.appendChild(l);
+}
+const STEPS = {
+  email:   ['<strong>Email first.</strong> Change the password and sign out of all other sessions. It’s the key to resetting everything else.', 'https://myaccount.google.com/security', 'Google security'],
+  bank:    ['<strong>Bank and PayPal.</strong> Change passwords, check recent payments, and call your bank about any cards saved in the browser.', '', ''],
+  crypto:  ['<strong>Crypto.</strong> Make a NEW wallet on a clean device and move your funds there. A new password does not protect a stolen wallet.', '', ''],
+  discord: ['<strong>Discord.</strong> Change your password (this logs out stolen logins) and turn on two-step login.', 'https://discord.com/app', 'Discord'],
+  steam:   ['<strong>Steam.</strong> Change your password, then choose “Deauthorize all other devices”.', 'https://store.steampowered.com/account/', 'Steam account'],
+  epic:    ['<strong>Epic Games.</strong> Change your password, sign out everywhere, turn on two-step login.', 'https://www.epicgames.com/account/password', 'Epic account'],
+  rockstar:['<strong>Rockstar.</strong> Change your password and turn on two-step login.', 'https://socialclub.rockstargames.com/settings', 'Rockstar settings'],
+  console: ['<strong>PlayStation / Xbox.</strong> Change passwords and turn on two-step login.', '', ''],
+  social:  ['<strong>Social accounts.</strong> Change passwords and sign out of other devices in each app’s security settings.', '', ''],
+  browser: ['<strong>Every password saved in the browser.</strong> Change them, banks and shopping first. Then delete the saved passwords and cards from the browser.', '', '']
+};
+const ORDER = ['email','bank','crypto','discord','steam','epic','rockstar','console','social','browser'];
+document.getElementById('go').addEventListener('click', () => {
+  const ran = (document.querySelector('input[name=ran]:checked') || {}).value;
+  const hist = (document.querySelector('input[name=hist]:checked') || {}).value;
+  const picked = [...box.querySelectorAll('input:checked')].map(i => i.value);
+  const v = document.getElementById('verdict');
+  if (hist === 'stealer' || ran === 'yes') {
+    v.className = 'verdict bad';
+    v.textContent = 'Treat this PC as infected. Even if Windows removed something, assume everything below was stolen.';
+  } else if (ran === 'unsure' || hist === 'other') {
+    v.className = 'verdict unsure';
+    v.textContent = 'You can’t rule it out. Follow the plan to be safe: it costs an hour, and a stolen account costs far more.';
+  } else {
+    v.className = 'verdict ok';
+    v.textContent = 'If the file was never opened, delete it and empty the Recycle Bin. You’re very likely fine. The steps below are still good habits.';
+  }
+  const plan = document.getElementById('plan'); plan.innerHTML = '';
+  const keys = ORDER.filter(k => picked.includes(k) || k === 'email');
+  for (const k of keys) {
+    const [text, url, name] = STEPS[k];
+    const li = document.createElement('li');
+    li.innerHTML = `<label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input type="checkbox"> <span>${text}${url ? ` <a href="${url}" target="_blank" rel="noopener">${name}</a>` : ''}</span></label>`;
+    li.querySelector('input').addEventListener('change', e => li.classList.toggle('done', e.target.checked));
+    plan.appendChild(li);
+  }
+  const extra = [
+    '<strong>Turn on two-step login</strong> everywhere it’s offered.',
+    '<strong>Clean the PC.</strong> In Windows Security: Virus &amp; threat protection → Scan options → <em>Microsoft Defender Offline scan</em>. If anything ran, back up your files and reset Windows (Settings → System → Recovery). A reset is the only sure cure.',
+    '<strong>Tell the household:</strong> there is no GTA 6 for PC yet. Anything offering it is fake.'
+  ];
+  for (const t of extra) {
+    const li = document.createElement('li');
+    li.innerHTML = `<label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input type="checkbox"> <span>${t}</span></label>`;
+    li.querySelector('input').addEventListener('change', e => li.classList.toggle('done', e.target.checked));
+    plan.appendChild(li);
+  }
+  const r = document.getElementById('result'); r.classList.remove('hidden'); r.scrollIntoView({ behavior: 'smooth' });
+});
+</script>
+</body>
+</html>

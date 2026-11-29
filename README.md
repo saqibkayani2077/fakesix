@@ -5,6 +5,11 @@
 There is no GTA 6 for PC. Rockstar has not released one. Every "PC version", "crack", "repack",
 "early access" or "60fps patch" is fake, and security firms have found password stealers in many of them.
 
+**No download needed:** answer three questions at [saqibkayani2077.github.io/fakesix](https://saqibkayani2077.github.io/fakesix/)
+and get a recovery plan you can print or tick off on your phone.
+
+![FakeSix web check: three questions, then a recovery plan](docs/demo.gif)
+
 Windows Security may have already deleted the file. That does not undo what it took before it was caught.
 FakeSix tells you:
 
